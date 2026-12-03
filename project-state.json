@@ -42,7 +42,7 @@
       "status": "done",
       "branch": "feat/F03-purchase",
       "pr": "https://github.com/diovanibmotta/catraca/pull/1",
-      "latestReport": "docs/features/F03-purchase/reports/2026-12-02-2253-052bda2.md"
+      "latestReport": "docs/features/F03-purchase/reports/2026-12-02-2344-c92db15.md"
     },
     "F04": {
       "slug": "partner-api",
@@ -77,5 +77,5 @@
       "latestReport": "docs/features/F07-dashboard/reports/2026-12-02-2252-052bda2.md"
     }
   },
-  "mainFlowReport": "docs/evaluation/main-flow/2026-12-02-2245-2cb94d1.md"
+  "mainFlowReport": "docs/evaluation/main-flow/2026-12-02-2349-0e824a0.md"
 }
