@@ -8,5 +8,5 @@
 ## Progresso
 - [x] 1. `cancelEvent` transacional
 - [x] 2. Rota + painel
-- [ ] 3. Testes de integração (`tests/integration/cancel.test.js`)
-- [ ] 4. Gates verdes e verificação manual (E3)
+- [x] 3. Testes de integração (`tests/integration/cancel.test.js`)
+- [x] 4. Gates verdes e verificação manual (E3)
