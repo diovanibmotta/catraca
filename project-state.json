@@ -31,23 +31,23 @@
     "F02": {
       "slug": "events",
       "wave": 2,
-      "status": "in_progress",
+      "status": "merged_pending_main_eval",
       "branch": "feat/F02-events",
-      "pr": null,
-      "latestReport": null
+      "pr": "https://github.com/diovanibmotta/catraca/pull/2",
+      "latestReport": "docs/features/F02-events/reports/2026-12-02-2226-0e8356e.md"
     },
     "F03": {
       "slug": "purchase",
       "wave": 2,
-      "status": "in_progress",
+      "status": "merged_pending_main_eval",
       "branch": "feat/F03-purchase",
-      "pr": null,
-      "latestReport": null
+      "pr": "https://github.com/diovanibmotta/catraca/pull/1",
+      "latestReport": "docs/features/F03-purchase/reports/2026-12-02-2228-e64f9d9.md"
     },
     "F04": {
       "slug": "partner-api",
       "wave": 3,
-      "status": "planned",
+      "status": "in_progress",
       "branch": "feat/F04-partner-api",
       "pr": null,
       "latestReport": null
@@ -55,7 +55,7 @@
     "F05": {
       "slug": "checkin",
       "wave": 3,
-      "status": "planned",
+      "status": "in_progress",
       "branch": "feat/F05-checkin",
       "pr": null,
       "latestReport": null
@@ -63,7 +63,7 @@
     "F06": {
       "slug": "cancellation",
       "wave": 3,
-      "status": "planned",
+      "status": "in_progress",
       "branch": "feat/F06-cancellation",
       "pr": null,
       "latestReport": null
@@ -71,7 +71,7 @@
     "F07": {
       "slug": "dashboard",
       "wave": 3,
-      "status": "planned",
+      "status": "in_progress",
       "branch": "feat/F07-dashboard",
       "pr": null,
       "latestReport": null
