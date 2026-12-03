@@ -7,4 +7,4 @@
 5. Commit incremental → avaliador independente → correções.
 
 ## Progresso
-- [ ] 1 middleware+router  - [ ] 2 GET rotas  - [ ] 3 POST  - [ ] 4 testes  - [ ] 5 gates/manual/PR
+- [x] 1-3 implementados  - [x] 4 testes  - [x] gates verdes  - [ ] manual + PR

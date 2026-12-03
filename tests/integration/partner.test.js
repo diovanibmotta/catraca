@@ -53,7 +53,7 @@ test('F04-AC3/AC5 compra 202 pending e consulta do ticket', async () => {
 
 test('F04-AC4 erros em ordem 422 -> 404 -> 409', async () => {
   const e = await insertEvent({ capacity: 1 });
-  for (const j of [undefined, {}, { cardNumber: OK.cardNumber }, { ...OK, buyerEmail: 'x' }, { ...OK, cardNumber: '123' }, '{quebrado']) {
+  for (const j of [null, {}, { cardNumber: OK.cardNumber }, { ...OK, buyerEmail: 'x' }, { ...OK, cardNumber: '123' }, '{quebrado']) {
     const r = await buy(e, j);
     assert.equal(r.status, 422, JSON.stringify(j));
     assert.deepEqual(r.body, { error: 'invalid_request' });
