@@ -6,3 +6,6 @@
 4. Vitrine `/`, detalhe `/events/:id`, `POST …/purchase`, `/my-tickets`, `lib/status.js`.
 5. Teste de rajada (30 simultâneas × 3 rodadas, lotação 5) e de gateway tardio vs. status (`cancelled` não volta).
 6. Commit incremental → avaliador independente → correções.
+
+## Progresso
+- [ ] 1 gateway · [ ] 2 service · [ ] 3 resolver · [ ] 4 rotas/status · [ ] 5 testes de rajada/tardio · [ ] 6 gates + verificação manual
