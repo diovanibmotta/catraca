@@ -5,3 +5,6 @@
 3. `POST …/purchases` delegando em `services.purchase` (mapeamento de erros e ordem).
 4. Testes: 401, contrato, erros em ordem, rajada ×2.
 5. Commit incremental → avaliador independente → correções.
+
+## Progresso
+- [x] 1-3 implementados  - [x] 4 testes  - [x] gates verdes  - [ ] manual + PR
