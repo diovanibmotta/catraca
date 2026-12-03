@@ -4,3 +4,6 @@
 2. Painel com `data-testid` estáveis e formatação em reais.
 3. Integração: cenário E1 (R$ 350,00), cancelamento (estornados), isolamento B×A.
 4. Commit incremental → avaliador independente → correções.
+
+## Progresso
+- [ ] 1 metrics() · [ ] 2 painel · [ ] 3 testes de integração · [ ] 4 gates + checagem manual · [ ] 5 PR
