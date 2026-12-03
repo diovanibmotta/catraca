@@ -26,7 +26,7 @@
       "status": "done",
       "branch": "main",
       "pr": null,
-      "latestReport": "docs/features//F01-foundation//reports//2026-12-02-2250-052bda2.md"
+      "latestReport": "docs/features/F01-foundation/reports/2026-12-02-2250-052bda2.md"
     },
     "F02": {
       "slug": "events",
@@ -34,7 +34,7 @@
       "status": "done",
       "branch": "feat/F02-events",
       "pr": "https://github.com/diovanibmotta/catraca/pull/2",
-      "latestReport": "docs/features//F02-events//reports//2026-12-02-2249-052bda2.md"
+      "latestReport": "docs/features/F02-events/reports/2026-12-02-2249-052bda2.md"
     },
     "F03": {
       "slug": "purchase",
@@ -42,7 +42,7 @@
       "status": "done",
       "branch": "feat/F03-purchase",
       "pr": "https://github.com/diovanibmotta/catraca/pull/1",
-      "latestReport": "docs/features//F03-purchase//reports//2026-12-02-2253-052bda2.md"
+      "latestReport": "docs/features/F03-purchase/reports/2026-12-02-2253-052bda2.md"
     },
     "F04": {
       "slug": "partner-api",
@@ -50,7 +50,7 @@
       "status": "done",
       "branch": "feat/F04-partner-api",
       "pr": "https://github.com/diovanibmotta/catraca/pull/6",
-      "latestReport": "docs/features//F04-partner-api//reports//2026-12-02-2252-052bda2.md"
+      "latestReport": "docs/features/F04-partner-api/reports/2026-12-02-2252-052bda2.md"
     },
     "F05": {
       "slug": "checkin",
@@ -58,7 +58,7 @@
       "status": "done",
       "branch": "feat/F05-checkin",
       "pr": "https://github.com/diovanibmotta/catraca/pull/5",
-      "latestReport": "docs/features//F05-checkin//reports//2026-12-02-2249-052bda2.md"
+      "latestReport": "docs/features/F05-checkin/reports/2026-12-02-2249-052bda2.md"
     },
     "F06": {
       "slug": "cancellation",
@@ -66,7 +66,7 @@
       "status": "done",
       "branch": "feat/F06-cancellation",
       "pr": "https://github.com/diovanibmotta/catraca/pull/4",
-      "latestReport": "docs/features//F06-cancellation//reports//2026-12-02-2252-052bda2.md"
+      "latestReport": "docs/features/F06-cancellation/reports/2026-12-02-2252-052bda2.md"
     },
     "F07": {
       "slug": "dashboard",
@@ -74,8 +74,8 @@
       "status": "done",
       "branch": "feat/F07-dashboard",
       "pr": "https://github.com/diovanibmotta/catraca/pull/3",
-      "latestReport": "docs/features//F07-dashboard//reports//2026-12-02-2252-052bda2.md"
+      "latestReport": "docs/features/F07-dashboard/reports/2026-12-02-2252-052bda2.md"
     }
   },
-  "mainFlowReport": "docs/evaluation/main-flow//2026-12-02-2245-2cb94d1.md"
+  "mainFlowReport": "docs/evaluation/main-flow/2026-12-02-2245-2cb94d1.md"
 }
