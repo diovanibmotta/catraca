@@ -82,3 +82,27 @@ test('XSS: nome do usuário é escapado na navegação', async () => {
   assert.ok(!r.text.includes('<script>alert(1)</script>'));
   assert.ok(r.text.includes('&lt;script&gt;'));
 });
+
+test('F01-AC4 guard real: /organizer/* bloqueia visitante e participante, libera organizador', async () => {
+  const v = await new Client().get('/organizer');
+  assert.equal(v.status, 302);
+  assert.match(v.location, /^\/login/);
+  assert.equal((await new Client().get('/organizer/qualquer')).status, 302);
+  const p = await new Client().login(PARTICIPANT);
+  assert.equal((await p.get('/organizer')).status, 403);
+  assert.equal((await p.get('/organizer/events')).status, 403);
+  assert.equal((await (await new Client().login(ORG_A)).get('/organizer')).status, 200);
+});
+
+test('F01-AC8 AVAILABLE_SQL: só pending+confirmed ocupam; cancelado = 0', async () => {
+  const { insertEvent, insertTicket } = require('../helpers/db');
+  const { AVAILABLE_SQL } = require('../../src/lib/seats');
+  const e = await insertEvent({ capacity: 5 });
+  for (const status of ['pending', 'pending', 'confirmed', 'declined', 'cancelled', 'refunded']) {
+    await insertTicket({ eventId: e, status });
+  }
+  const avail = async () => (await sql(`SELECT ${AVAILABLE_SQL} AS n FROM events e WHERE e.id = $1`, [e]))[0].n;
+  assert.equal(await avail(), 2);
+  await sql("UPDATE events SET status = 'cancelled' WHERE id = $1", [e]);
+  assert.equal(await avail(), 0);
+});

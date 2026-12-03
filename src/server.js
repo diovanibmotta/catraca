@@ -52,6 +52,10 @@ async function main() {
     res.json({ status: 'ok' });
   });
   auth.registerRoutes(app, ctx);
+  // Guard central da área do organizador (R13): vale para TODA rota /organizer/*, de qualquer feature.
+  app.use('/organizer', auth.requireRole('organizer'));
+  app.get('/organizer', (req, res) => res.send(page(req, 'Área do organizador',
+    '<p><a href="/organizer/events">Meus eventos</a></p>')));
   loadFeatures(app, ctx);
 
   app.use((req, res) => {
