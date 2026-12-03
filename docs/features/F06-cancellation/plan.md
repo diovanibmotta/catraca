@@ -4,3 +4,9 @@
 2. Rota `POST …/cancel` com `loadOwnedEvent`; painel com botão e aviso.
 3. Integração: estorno/cancelamento, gateway tardio, 409 em rascunho/duplicado, 404 para B, corrida compra×cancelamento.
 4. Commit incremental → avaliador independente → correções.
+
+## Progresso
+- [x] 1. `cancelEvent` transacional
+- [x] 2. Rota + painel
+- [x] 3. Testes de integração (`tests/integration/cancel.test.js`)
+- [x] 4. Gates verdes e verificação manual (E3)
