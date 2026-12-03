@@ -1,14 +1,80 @@
 {
   "project": "catraca",
   "note": "Memória do projeto entre sessões. status: planned | in_progress | evaluating | needs_fix | done. latestReport = relatório de avaliação mais recente da feature.",
-  "waves": { "1": ["F01"], "2": ["F02", "F03"], "3": ["F04", "F05", "F06", "F07"], "4": ["integration"] },
+  "waves": {
+    "1": [
+      "F01"
+    ],
+    "2": [
+      "F02",
+      "F03"
+    ],
+    "3": [
+      "F04",
+      "F05",
+      "F06",
+      "F07"
+    ],
+    "4": [
+      "integration"
+    ]
+  },
   "features": {
-    "F01": { "slug": "foundation",   "wave": 1, "status": "in_progress", "branch": "main", "pr": null, "latestReport": null },
-    "F02": { "slug": "events",       "wave": 2, "status": "planned", "branch": "feat/F02-events", "pr": null, "latestReport": null },
-    "F03": { "slug": "purchase",     "wave": 2, "status": "planned", "branch": "feat/F03-purchase", "pr": null, "latestReport": null },
-    "F04": { "slug": "partner-api",  "wave": 3, "status": "planned", "branch": "feat/F04-partner-api", "pr": null, "latestReport": null },
-    "F05": { "slug": "checkin",      "wave": 3, "status": "planned", "branch": "feat/F05-checkin", "pr": null, "latestReport": null },
-    "F06": { "slug": "cancellation", "wave": 3, "status": "planned", "branch": "feat/F06-cancellation", "pr": null, "latestReport": null },
-    "F07": { "slug": "dashboard",    "wave": 3, "status": "planned", "branch": "feat/F07-dashboard", "pr": null, "latestReport": null }
+    "F01": {
+      "slug": "foundation",
+      "wave": 1,
+      "status": "done",
+      "branch": "main",
+      "pr": null,
+      "latestReport": "docs/features/F01-foundation/reports/2026-12-02-2223-b72c005.md"
+    },
+    "F02": {
+      "slug": "events",
+      "wave": 2,
+      "status": "in_progress",
+      "branch": "feat/F02-events",
+      "pr": null,
+      "latestReport": null
+    },
+    "F03": {
+      "slug": "purchase",
+      "wave": 2,
+      "status": "in_progress",
+      "branch": "feat/F03-purchase",
+      "pr": null,
+      "latestReport": null
+    },
+    "F04": {
+      "slug": "partner-api",
+      "wave": 3,
+      "status": "planned",
+      "branch": "feat/F04-partner-api",
+      "pr": null,
+      "latestReport": null
+    },
+    "F05": {
+      "slug": "checkin",
+      "wave": 3,
+      "status": "planned",
+      "branch": "feat/F05-checkin",
+      "pr": null,
+      "latestReport": null
+    },
+    "F06": {
+      "slug": "cancellation",
+      "wave": 3,
+      "status": "planned",
+      "branch": "feat/F06-cancellation",
+      "pr": null,
+      "latestReport": null
+    },
+    "F07": {
+      "slug": "dashboard",
+      "wave": 3,
+      "status": "planned",
+      "branch": "feat/F07-dashboard",
+      "pr": null,
+      "latestReport": null
+    }
   }
 }
