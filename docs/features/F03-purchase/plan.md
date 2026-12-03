@@ -8,4 +8,4 @@
 6. Commit incremental → avaliador independente → correções.
 
 ## Progresso
-- [ ] 1 gateway · [ ] 2 service · [ ] 3 resolver · [ ] 4 rotas/status · [ ] 5 testes de rajada/tardio · [ ] 6 gates + verificação manual
+- [x] 1 gateway · [x] 2 service · [x] 3 resolver · [x] 4 rotas/status · [x] 5 testes · [x] 6 gates + verificação manual (escala 1: 0001 confirma <5s, 0004 pendente aos 22s e recusado aos 46s)
