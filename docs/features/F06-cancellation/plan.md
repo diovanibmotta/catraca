@@ -6,7 +6,7 @@
 4. Commit incremental → avaliador independente → correções.
 
 ## Progresso
-- [ ] 1. `cancelEvent` transacional
-- [ ] 2. Rota + painel
+- [x] 1. `cancelEvent` transacional
+- [x] 2. Rota + painel
 - [ ] 3. Testes de integração (`tests/integration/cancel.test.js`)
 - [ ] 4. Gates verdes e verificação manual (E3)
