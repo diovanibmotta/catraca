@@ -5,7 +5,7 @@ const db = require('../../db');
 const SQL = `UPDATE tickets SET status = CASE gateway_outcome WHEN 'approved' THEN 'confirmed' ELSE 'declined' END
   WHERE status = 'pending' AND gateway_due_at <= now()`;
 
-function start(intervalMs = 250) {
+function start(intervalMs = 100) {
   let running = false;
   const timer = setInterval(async () => {
     if (running) return;

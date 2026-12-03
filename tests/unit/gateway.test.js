@@ -4,11 +4,11 @@ const { decide } = require('../../src/lib/gateway');
 const { statusLabel } = require('../../src/lib/status');
 
 const CASES = [
-  ['4000000000000001', 'approved', 2000, 5000],
-  ['4000000000000002', 'declined', 2000, 5000],
+  ['4000000000000001', 'approved', 2000, 4500],
+  ['4000000000000002', 'declined', 2000, 4500],
   ['4000000000000003', 'approved', 30000, 40000],
   ['4000000000000004', 'declined', 30000, 40000],
-  ['4000000000009999', 'declined', 2000, 5000],
+  ['4000000000009999', 'declined', 2000, 4500],
 ];
 
 for (const [card, outcome, min, max] of CASES) {
