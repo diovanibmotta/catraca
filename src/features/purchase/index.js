@@ -55,6 +55,7 @@ ${e.available > 0 ? `<span data-testid="available-seats">${e.available}</span> v
     if (r.error === 'sold_out') {
       return res.status(409).send(page(req, ev?.name ?? 'Esgotado', '<p data-testid="sold-out">Ingressos esgotados</p>'));
     }
+    if (!ev) return res.status(422).send(page(req, 'Erro', formError('Dados inválidos')));
     res.status(422).send(detail(req, ev, 'Cartão inválido: informe 16 dígitos'));
   });
 
