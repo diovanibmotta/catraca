@@ -37,10 +37,10 @@ test('F03-AC2/AC7 compra nasce pending, rápida, e vira confirmed; recusa libera
   assert.equal(ok.status, 303);
   await waitFor(async () => (await count(e, "AND status='confirmed'")) === 1);
   assert.match((await c.get('/my-tickets')).text, /confirmado/);
-  // recusa: cartão ...0002 declina e libera a vaga
+  // recusa: cartão ...0004 declina e libera a vaga
   const e2 = await insertEvent({ capacity: 1 });
   const c2 = await buyer();
-  await buy(c2, e2, '4000000000000002');
+  await buy(c2, e2, CARD_SLOW); // recusa lenta: a vaga ainda está ocupada na checagem de 409
   assert.equal((await buy(await buyer(), e2)).status, 409);
   await waitFor(async () => (await count(e2, "AND status='declined'")) === 1);
   assert.equal((await buy(await buyer(), e2)).status, 303);
