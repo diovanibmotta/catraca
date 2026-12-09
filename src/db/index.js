@@ -5,6 +5,11 @@ const config = require('../config');
 
 const pool = new Pool({ connectionString: config.databaseUrl, max: 20, idleTimeoutMillis: 5000 });
 
+// Sem estes listeners, perder o banco (restart, rede) derruba o processo; o pool reconecta na próxima query.
+const logLost = (err) => console.error('[db] conexão perdida:', err.message);
+pool.on('error', logLost); // conexões ociosas
+pool.on('connect', (client) => client.on('error', () => {})); // em uso: a query pendente já rejeita
+
 const query = (text, params) => pool.query(text, params);
 
 // Executa fn(client) em transação. Qualquer erro faz ROLLBACK.
